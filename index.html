@@ -4,8 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>The Walking Zombie 2 Cut Content Mod — Download (BepInEx)</title>
-  <meta name="description" content="Download the Cut Content Mod for The Walking Zombie 2 (PC / BepInEx). Restores cut stationary weapons, the Bottle, and Amanda's Lost Key while preventing save-load deletion." />
-  <meta name="keywords" content="The Walking Zombie 2 Cut Content Mod, The Walking Zombie 2 mods, TWZ2 stationary weapons mod, BepInEx mod" />
+  <meta name="description" content="Download the Cut Content Mod & QuestLock addon for The Walking Zombie 2 (PC / BepInEx). Restores cut stationary weapons, hidden items, and temporary quest gear while preventing save-load deletion." />
+  <meta name="keywords" content="The Walking Zombie 2 Cut Content Mod, The Walking Zombie 2 mods, TWZ2 stationary weapons mod, QuestLock mod, BepInEx mod" />
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, sans-serif; }
     
@@ -111,18 +111,18 @@
     </div>
 
     <p class="intro">
-      A custom BepInEx 5 plugin for the PC version of <em>The Walking Zombie 2</em> that restores cut stationary weapons and hidden items to your inventory—and patches the game's startup cleanup so they never disappear when restarting your game.
+      A custom BepInEx 5 mod pack for the PC version of <em>The Walking Zombie 2</em> featuring <code>CutContentMod.dll</code> and <code>questlock.dll</code>. Restores cut stationary weapons, hidden items, and temporary quest gear to your inventory—and blocks the game from deleting them.
     </p>
 
     <div class="download-box">
       <a class="btn" href="CutContentMod.zip" download>⬇ Download CutContentMod.zip</a>
-      <p class="file-meta">Requires BepInEx 5 (x64) - Compatible with existing saves</p>
+      <p class="file-meta">Includes CutContentMod.dll &amp; questlock.dll - Requires BepInEx 5 (x64)</p>
     </div>
 
     <h2>Key Features</h2>
     <ul>
-      <li><strong>Permanent Save Protection:</strong> Patches <code>CItemManager.Init()</code> at runtime so the game stops deleting cut stationary weapons and items whenever you exit and re-enter your save.</li>
-      <li><strong>Restores 7 Cut &amp; Hidden Items:</strong> Press <code>F9</code> in-game to claim all missing cut items:
+      <li><strong>Permanent Save Protection:</strong> Patches the game's cleanup routines at runtime so cut stationary weapons and quest-locked items never disappear when exiting missions or restarting your save.</li>
+      <li><strong><code>CutContentMod.dll</code> — Restores 7 Cut Items (Press <code>F9</code>):</strong>
         <ul>
           <li>Machine Gun (Stationary)</li>
           <li>Dancing Destroyer (Stationary)</li>
@@ -133,15 +133,30 @@
           <li>Key to the Shed</li>
         </ul>
       </li>
-      <li><strong>Duplicate-Safe Granting:</strong> Pressing <code>F9</code> automatically checks your backpack, trunk, and equipped slots first—only spawning the items you do not already own.</li>
-      <li><strong>Lightweight &amp; Standalone:</strong> Single <code>.dll</code> plugin with zero external assets or overwritten game files.</li>
+      <li><strong><code>questlock.dll</code> — Restores 11 Quest &amp; Hidden Items (Press <code>F9</code>):</strong>
+        <ul>
+          <li>Pineapple Grenades (x100) — Special explosive grenades</li>
+          <li>Snow Grenades (x100) — Special snow grenades</li>
+          <li>Rocket Launcher — Temporary mission weapon</li>
+          <li>Cross — Temporary mission weapon</li>
+          <li>Chainsaw — Temporary mission weapon</li>
+          <li>Thor's Hammer — Quest item version (not the weapon)</li>
+          <li>Peacock — A hidden item</li>
+          <li>Boris's Watch — Quest item from Woodlands</li>
+          <li>Yellow Keycard — Quest item from Woodlands</li>
+          <li>Continuity Converter — A hidden item</li>
+          <li>Meat — A hidden item</li>
+        </ul>
+      </li>
+      <li><strong>Duplicate-Safe Granting:</strong> Pressing <code>F9</code> triggers both plugins simultaneously while checking your backpack, trunk, and equipped slots first—only spawning items you do not already own.</li>
+      <li><strong>Modular &amp; Standalone:</strong> Two lightweight <code>.dll</code> plugins you can use together or individually with zero overwritten game files.</li>
     </ul>
 
     <h2>How to Install</h2>
     <ol>
       <li>Install <strong>BepInEx 5 (x64)</strong> into your <em>The Walking Zombie 2</em> game folder and run the game once to generate the <code>plugins</code> folder.</li>
-      <li>Extract <code>CutContentMod.zip</code> so <code>CutContentMod.dll</code> is placed inside <code>BepInEx\plugins\</code>.</li>
-      <li>Launch the game, load into your save with enough free backpack space (2 slots per stationary weapon), and press <code>F9</code> to receive the items.</li>
+      <li>Extract <code>CutContentMod.zip</code> so both <code>CutContentMod.dll</code> and <code>questlock.dll</code> are placed inside <code>BepInEx\plugins\</code> (you can also remove either <code>.dll</code> if you only want one of them).</li>
+      <li>Launch the game, load into your save with enough free backpack space, and press <code>F9</code> to receive all missing items.</li>
     </ol>
 
     <h2>Troubleshooting &amp; FAQ</h2>
@@ -150,12 +165,12 @@
       <div class="faq-a">Make sure you are fully loaded into your save file (not on the main menu) and have enough open backpack space—each stationary weapon takes 2 inventory slots. Also verify that you installed the <strong>x64</strong> version of BepInEx 5.</div>
     </div>
     <div class="faq-item">
-      <div class="faq-q">Will the stationary weapons disappear when I restart?</div>
-      <div class="faq-a">No—as long as <code>CutContentMod.dll</code> remains in your <code>BepInEx\plugins\</code> folder, the startup deletion check is blocked and your items will stay saved permanently.</div>
+      <div class="faq-q">Will the items disappear when I finish a quest or restart?</div>
+      <div class="faq-a">No—as long as <code>CutContentMod.dll</code> and <code>questlock.dll</code> remain in your <code>BepInEx\plugins\</code> folder, the deletion checks are blocked and your items stay saved permanently.</div>
     </div>
     <div class="faq-item">
       <div class="faq-q">Is it safe to remove?</div>
-      <div class="faq-a">Yes—because this mod patches methods in memory at runtime, removing <code>CutContentMod.dll</code> cleanly uninstalls the plugin.</div>
+      <div class="faq-a">Yes—because both plugins patch methods in memory at runtime, removing <code>CutContentMod.dll</code> and <code>questlock.dll</code> cleanly uninstalls the mod.</div>
     </div>
 
     <div class="footer">Created with C# &amp; Harmony - The Walking Zombie 2 Modding</div>
