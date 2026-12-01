@@ -12,6 +12,18 @@ Weapons & Items Included (Press F9 in-game)
 - AA Gun (Stationary) — Cut 2-slot anti-air weapon.
 - Bottle — Unused 2-slot melee weapon.
 - Amanda's Lost Key — Cut 1-slot quest key item.
+- Pineapple Grenades (x100) — Special explosive grenades.
+- Snow Grenades (x100) — Special snow grenades.
+- Rocket Launcher — Temporary mission weapon.
+- Cross — Temporary mission weapon.
+- Chainsaw — Temporary mission weapon.
+- Thor's Hammer — Quest item version (not the weapon).
+- Peacock — A hidden item.
+- Boris's Watch — Quest item from Woodlands.
+- Yellow Keycard — Quest item from Woodlands.
+- Continuity Converter — A hidden item.
+- Meat — A hidden item.
+
 
 Features
 
