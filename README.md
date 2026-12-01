@@ -33,5 +33,5 @@ Features
 How to Install
 
 1. Install BepInEx 5 (x64) into your The Walking Zombie 2 folder.
-2. Download CutContentMod.zip and put CutContentMod.dll inside BepInEx\plugins.
+2. Download CutContentMod.zip and put CutContentMod.dll and questlock.dll inside BepInEx\plugins.
 3. Load into your save (make sure you have free backpack space) and press F9.
